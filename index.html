@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تجاره جملة</title>
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <div class="crud">
+        <div class="head">
+            <h2> الشيخ اسامه</h2>
+            <p>لتجاره المواد الغذائية </p>
+        </div>
+        <div class="inputs">
+            <input type="text" id="title" placeholder=" اسم الصنف ">
+            <div class="price">
+               
+                <input onkeyup="gettotal()" type="number" id="price" placeholder=" السعر ">
+                <input onkeyup="gettotal()" type="number" id="count" placeholder=" العدد ">
+                <input onkeyup="gettotal()" type="number" id="discound" placeholder=" الخصم ">
+                
+                <small id="total"></small>
+            </div>
+           
+            <input type="text" id="category" placeholder=" الفئة ">
+            <button id="submit"> انشاء الصنف </button>
+        </div>
+        <div class="outputs">
+            <div class="searchblock">
+                <input onkeyup="searchDte(this.value)" type="text" id="search" placeholder="  البحث ">
+                <div class="btnsearch">
+                    <button onclick="searchdata(this.id)" id="searchtitle"> البحث عن طريق الاسم </button>
+                    <button onclick="searchdata(this.id)" id="searchgategory"> البحث عن طريق الفئة </button>
+                </div>
+            </div>
+            <div id="deleteall">
+                
+            </div>
+            <table>
+                <tr>  
+                    <th> م </th>
+                    <th> اسم الصنف</th>
+                    <th> العدد </th>
+                    <th> السعر</th>
+                    <th> الخصم</th>
+                    <th> السعر النهائي</th>                    
+                    <th> الفئة</th>
+                    <th> التعديل </th>
+                    <th> الحذف </th>
+                </tr>
+                <tbody id="tbody">
+                    
+                    
+                </tbody>
+            </table>
+        </div>
+    </div>
+    <script src="js/main.js"></script>
+</body>
+</html>
